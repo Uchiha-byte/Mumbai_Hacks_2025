@@ -644,7 +644,6 @@ Contributions are welcome! Please follow these steps:
 - Follow PEP 8 for Python code
 - Use TypeScript for frontend code
 - Write meaningful commit messages
-- Add tests for new features
 - Update documentation as needed
 
 ---
